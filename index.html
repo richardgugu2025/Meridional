@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meridional Lanches Nova Lima</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      background-color:orange;
+      color: #8B0000;
+    }
+    header {
+      background-color:#d35400 ;
+      color: rgb(255, 255, 255);
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      width: 100px;
+      height: auto;
+    }
+    nav {
+      background-color:  #8B0000;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: orange;
+    }
+    .hero {
+      background-image: url('./banner-lanches.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #8B0000;
+      text-align: center;
+      padding: 100px 20px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.3em;
+      margin-bottom: 20px;
+    }
+    .hero a {
+      background-color:  #8B0000;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: background 0.3s ease;
+    }
+    .hero a:hover {
+      background-color: #e67e22;
+    }
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .destaques h2 {
+      color: #8B0000;
+    }
+    .destaques .grid {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .destaques img {
+      width: 200px;
+      border-radius: 10px;
+      border: 3px solid #8B0000;
+    }
+    .testimonials {
+      background-color: orange;
+      padding: 40px 20px;
+      text-align: center;
+      color: white;
+    }
+    .testimonials h2 {
+      margin-bottom: 20px;
+    }
+    .testimonials blockquote {
+      font-style: italic;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+    .testimonials footer {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 60px;
+      height: 60px;
+      z-index: 100;
+    }
+    .whatsapp-float img {
+      width: 100%;
+      border-radius: 50%;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+    .whatsapp-float img:hover {
+      transform: scale(1.1);
+    }
+    footer {
+      background-color:#8B0000 ;
+      color:  #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="./logo_com_o_nome_Meri-removebg-preview.png" alt="Logo Meridional - Gorila com Coxinha e Coroa">
+    <h1>Meridional Lanches</h1>
+    <p>Os melhores salgados de Nova Lima!</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="menu.html">Menu</a>
+    <a href="galeria.html">Galeria</a>
+    <a href="contato.html">Contato</a>
+    <a href="pedido.html">Faça um Pedido</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Bem-vindo à Meridional</h1>
+    <p>Experimente nossas delícias artesanais, feitas com amor e tradição.</p>
+    <a href="menu.html">Ver o Cardápio</a>
+  </section>
+
+  <main>
+    <h2>Tradição em cada mordida</h2>
+    <p>Há mais de 10 anos servindo os melhores salgados da região de Nova Lima. Coxinhas, risoles, empadas e muito mais feitos com ingredientes selecionados e sabor inigualável.</p>
+  </main>
+
+  <section class="destaques">
+    <h2>Nossos Favoritos</h2>
+    <div class="grid">
+      <img src="./coxinha-de-frango.jpg" alt="Coxinha crocante">
+      <img src="./empadao.jpg" alt="Empada cremosa">
+      <img src="./risole.jpg" alt="Risole recheado">
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>O que nossos clientes dizem</h2>
+    <blockquote>
+      <p>"Melhor coxinha da cidade! Atendimento excelente e entrega rápida."</p>
+      <footer>— Ana Paula, Nova Lima</footer>
+    </blockquote>
+    <blockquote>
+      <p>"Sempre peço para festas. Qualidade e sabor incomparáveis!"</p>
+      <footer>— João Carlos, Belo Horizonte</footer>
+    </blockquote>
+  </section>
+
+  <a href="https://wa.me/5531999999999" class="whatsapp-float" target="_blank">
+    <img src="./whatsapp-logo-icon-free-png-removebg-preview.png" alt="WhatsApp">
+  </a>
+
+  <footer>
+    <p>&copy; 2025 Meridional Lanches - Nova Lima. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+/* style.css */
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: orange;
+  color: black
+}
+
+header {
+  background-color: #ff8000;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+#logo {
+  width: 150px;
+  margin-top: 10px;
+}
+
+nav {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #ff6600;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.cta-button:hover {
+  background-color: black;
+}
+
+footer {
+  background-color: #f66918;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+#carrinho {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: orange;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#carrinho table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+#carrinho th, #carrinho td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+#carrinho input[type="number"] {
+  width: 60px;
+}
+
+#carrinho form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#carrinho button {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.destaques .grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.destaques img {
+  width: 150px;
+  height: auto;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 auto;
+  display: block;
+}

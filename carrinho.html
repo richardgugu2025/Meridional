@@ -1,0 +1,43 @@
+<section id="carrinho">
+  <h2>Seu Carrinho</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Produto</th>
+        <th>Quantidade</th>
+        <th>Preço Unitário</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Coxinha</td>
+        <td><input type="number" value="2" min="0"></td>
+        <td>R$ 5,00</td>
+        <td>R$ 10,00</td>
+      </tr>
+      <tr>
+        <td>Empada</td>
+        <td><input type="number" value="1" min="0"></td>
+        <td>R$ 6,00</td>
+        <td>R$ 6,00</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>Total do Pedido:</strong> R$ 16,00</p>
+
+  <form action="pedido.html" method="post">
+    <label for="nome">Seu nome:</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="telefone">Telefone:</label>
+    <input type="tel" id="telefone" name="telefone" required>
+
+    <label for="observacoes">Observações:</label>
+    <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+
+    <button type="submit">Finalizar Pedido</button>
+  </form>
+</section>
